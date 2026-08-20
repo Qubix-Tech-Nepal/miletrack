@@ -1,0 +1,8 @@
+{
+  "name": "Remix MileTrack Enterprise",
+  "description": "Enterprise SaaS solution for automated mileage tracking, multi-level approvals, and financial reporting to streamline business travel reimbursement workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
